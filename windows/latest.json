@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
-  "notes": "",
-  "pub_date": "2026-12-22T22:21:54.923Z",
+  "version": "0.2.1",
+  "notes": "Lista per cdo pajisje, shkycje nga llogaria dhe perditesime ne Android TV.",
+  "pub_date": "2026-12-22T23:18:10.361Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTd2I3U1FYYUxHUi9WWVpRaXcwNDhBWUMybHFwYVB5QWZiNzZVTStHak14c2hZR0Z2SzlmTTVvdVVPNHpQZlh2KzRKcGlMYmhDV3J2ZCtrUWtaVjJkMFRvSnhFc0UwL2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc4MTE0CWZpbGU6UlRWXzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMAoyMXp0dERrV0hiMjZjU1NiS2NCZXJYeGs2U1ZZSXY4OEIwM2MxajVWdmgzbWc2TDBLWFhRU1FCL2V6ejBWYVRPOHRBWVJkNkd2V1QvcnpJZUhlbndCQT09Cg==",
-      "url": "https://github.com/rogest-network/rtv-updates/releases/download/v0.2.0/RTV_0.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTd2I3U1FYYUxHUnpXUXp4MWpGSnF3eFRYME9jazhRQ0tKNUpnZ1V3bHc5NFRydG5GdjhMcXc5dHNlMGtqUjdRVHNjUmVwOGNqNk8wVEFYYXFrRFVBa3ltdkt3U3FWcWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTgwNjk5CWZpbGU6UlRWXzAuMi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMQptOW5XUEdnOU9IOFd4SDdyZ2tLZGJNQjR3RWpwNWxiVlBsZzVHVUVDY3JIMHY5N3ZObnloeHpZdEN5RzI5MnNkZ21CV2xPaUVqOHVhYkdOdFRlQmVBdz09Cg==",
+      "url": "https://github.com/rogest-network/rtv-updates/releases/download/v0.2.1/RTV_0.2.1_x64-setup.exe"
     }
   }
 }

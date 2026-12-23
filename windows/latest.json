@@ -1,11 +1,11 @@
 {
-  "version": "0.3.0",
-  "notes": "Kyçja për fëmijë, kujtesat, kanali i mëparshëm",
-  "pub_date": "2026-12-23T01:05:26.297Z",
+  "version": "0.3.1",
+  "notes": "Shigjetat ndërrojnë kanalin te Live, ekran më i pastër",
+  "pub_date": "2026-12-23T09:25:09.669Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTd2I3U1FYYUxHUitSOXRtNkJVS1Vtam43TEphclB0THNXU0JBMDB5UUExeWlGQVdjK1hTRWh4UHdlNWRxa2dhYksrNXhReHdOYmR2ZkxNd3IvNVUxTGhQTytSVG9MNHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg3ODk3CWZpbGU6UlRWXzAuMy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMApuUGpGNThZMWRrTzhoWndXRy9seEpGbzBTUG15RTJEY0JZajZ1NHlxZis1enB3ejJIaXhvSTJOdEFTL2QxZk9Id0pWZ0JackZleDFaUytHdVZEUExBUT09Cg==",
-      "url": "https://github.com/rogest-network/rtv-updates/releases/download/v0.3.0/RTV_0.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTd2I3U1FYYUxHUno5T3MvamtpZ3FJL1Mzam5JZVM1ZC9XcjFuaUdEM3ZBRUczVGEySFg2Qm01TC8rZk1yNjQzckpSSENvbWJadDBzQWlOVjRWazBhSWdya3FxYzhQWHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE3ODk2CWZpbGU6UlRWXzAuMy4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMQpNT2IzVFJ1Uy9GYkV4dTBaYnBpa3FCeGJYV1R2VHI3QVg0eWZMZkNTSmVHVEp0TUNSaWVPK2RwMkVsNis0NUFqY2VaZzJmdm01UEJuWG9waXB2UG9CQT09Cg==",
+      "url": "https://github.com/rogest-network/rtv-updates/releases/download/v0.3.1/RTV_0.3.1_x64-setup.exe"
     }
   }
 }

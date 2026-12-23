@@ -1,11 +1,11 @@
 {
-  "version": "0.2.2",
-  "notes": "Shume me i shpejte ne TV, Vazhdo ku mbete te filmat dhe serialet, dhe 11 ndreqje.",
-  "pub_date": "2026-12-23T00:25:04.709Z",
+  "version": "0.3.0",
+  "notes": "Kyçja për fëmijë, kujtesat, kanali i mëparshëm",
+  "pub_date": "2026-12-23T01:05:26.297Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTd2I3U1FYYUxHUjdnakdZb1RmVFhqWVRKMnAyRWN4WjNlNTJSeVFVQ08xQ214eFdEZGYzR0FQS0ZPQkRQblZURTZVL0R5L281cXBiMmo5eEhIZ0FRNTlySGtPMUJSM0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg0NTE0CWZpbGU6UlRWXzAuMi4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMgovcmdsODROZjlxYlJyWWJzQktXdmFaUTBmZnFRY01SK3ZnUUhueDVPRlNoVWRPVjVNK2JJdTdLdzNVR0dRbHJ1NkRQOUZvQWZ2NlVFdWhDVE5EckFCQT09Cg==",
-      "url": "https://github.com/rogest-network/rtv-updates/releases/download/v0.2.2/RTV_0.2.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTd2I3U1FYYUxHUitSOXRtNkJVS1Vtam43TEphclB0THNXU0JBMDB5UUExeWlGQVdjK1hTRWh4UHdlNWRxa2dhYksrNXhReHdOYmR2ZkxNd3IvNVUxTGhQTytSVG9MNHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg3ODk3CWZpbGU6UlRWXzAuMy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMApuUGpGNThZMWRrTzhoWndXRy9seEpGbzBTUG15RTJEY0JZajZ1NHlxZis1enB3ejJIaXhvSTJOdEFTL2QxZk9Id0pWZ0JackZleDFaUytHdVZEUExBUT09Cg==",
+      "url": "https://github.com/rogest-network/rtv-updates/releases/download/v0.3.0/RTV_0.3.0_x64-setup.exe"
     }
   }
 }

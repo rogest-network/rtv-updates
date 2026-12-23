@@ -1,8 +1,8 @@
 {
-  "version": "0.2.2",
-  "code": 202,
-  "notes": "Shume me i shpejte ne TV, Vazhdo ku mbete te filmat dhe serialet, dhe 11 ndreqje.",
-  "url": "https://github.com/rogest-network/rtv-updates/releases/download/v0.2.2/RTV_0.2.2_android-tv.apk",
-  "sha256": "bcd184bc7819bb6e86726cfdc9221a3563c5925aa2b70f82d990a0c151de87a5",
-  "size": 45128023
+  "version": "0.3.0",
+  "code": 300,
+  "notes": "Kyçja për fëmijë, kujtesat, kanali i mëparshëm",
+  "url": "https://github.com/rogest-network/rtv-updates/releases/download/v0.3.0/RTV_0.3.0_android-tv.apk",
+  "sha256": "730d1a61dfa8d6f1788cb533b504409e2b05c4cbffd8f621ddc940589f8adde5",
+  "size": 45144405
 }

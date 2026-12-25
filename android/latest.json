@@ -1,8 +1,8 @@
 {
-  "version": "0.4.0",
-  "code": 400,
-  "notes": "Profile për familjen, kohëmatësi i gjumit, renditja e të preferuarave, dy kanale njëherësh në PC",
-  "url": "https://github.com/rogest-network/rtv-updates/releases/download/v0.4.0/RTV_0.4.0_android-tv.apk",
-  "sha256": "e4f8adccb414591515a2d901d731fc3f2346adb70d8036f6663978b45b9499ac",
-  "size": 45152597
+  "version": "0.5.0",
+  "code": 500,
+  "notes": "RTV tani edhe në telefon dhe tablet Android, me prekje",
+  "url": "https://github.com/rogest-network/rtv-updates/releases/download/v0.5.0/RTV_0.5.0_android.apk",
+  "sha256": "1096766b9c1610296dc98bbad269f5b8f01ca9c7df033f1ce3e35b2ebded89bd",
+  "size": 45160790
 }

@@ -1,0 +1,11 @@
+{
+  "version": "0.5.0",
+  "notes": "RTV tani edhe në telefon dhe tablet Android, me prekje",
+  "pub_date": "2026-12-25T19:34:47.517Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTd2I3U1FYYUxHUjJSQTd2c1JmRTZLL0R2WERpTDlDMGNRclIzcjQvMmg3Lzhoa3lZdTRObWhzd1R1MGVzVXVneGJuTEgvSi9LM2V0V0pzNXpwRHNTdlI2SnJYeVFpUVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjI3MjgyCWZpbGU6UlRWXzAuNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMApOaG9DbkVNZDZKSThrb0JYQTczYkIrTE5QeEpvNGQrSndEaGY5dURvOFNNd21QOWR3ZzhDUXBNbXZNQnQyU0pmTnFWelRrZ3lJRmVLSXBxL3dzZURBdz09Cg==",
+      "url": "https://github.com/rogest-network/rtv-updates/releases/download/v0.5.0/RTV_0.5.0_x64-setup.exe"
+    }
+  }
+}
